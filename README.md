@@ -2,6 +2,8 @@
 
 API REST em FastAPI com MongoDB e Redis, executada com Docker Compose.
 
+A modelagem, os índices, o uso do Redis e as justificativas estão em [DOCUMENTACAO.md](DOCUMENTACAO.md).
+
 ## Pré-requisitos
 
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) instalado e **aberto**
@@ -20,6 +22,8 @@ Opcional: popular o banco com dados de exemplo.
 ```bash
 docker compose exec api python -m scripts.seed
 ```
+
+Cria 12 usuários, 301 chamados e um chamado com 5.000 interações (o id é impresso no terminal).
 
 ## Acessar
 
